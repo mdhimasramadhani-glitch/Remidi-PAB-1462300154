@@ -1,0 +1,31 @@
+name: remidi_154
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: 4.11.0      # Ini package utama Firebase yang wajib ada
+  firebase_auth: ^6.5.3
+  cloud_firestore: ^6.6.0
+  shared_preferences: ^2.5.5
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Ini untuk mendaftarkan folder tempat kamu menyimpan logo Freepik
+  assets:
+    - assets/images/logo_ecommerce.png
